@@ -108,7 +108,7 @@ AI 现在已经可以自主承担科研流程中的很多关键环节，从生�
 | 技能与工作流包 | 8 | claude-scientific-skills, AI-Research-SKILLs, ARIS, uditgoenka/autoresearch |
 | 文献检索、引文与论文工具 | 6 | paper-search-mcp, PaperBanana, CitationClaw |
 | 垂直领域智能体 | 2 | MedgeClaw, BioClaw |
-| 基准与评测 | 2 | ResearchClawBench, paperreview.ai |
+| 基准与评测 | 3 | ResearchClawBench, paperreview.ai |
 
 <!-- Hidden for now: | Agent Infrastructure & Runtimes | 4 | ToolUniverse, infiAgent, station | -->
 
@@ -250,6 +250,7 @@ AI 现在已经可以自主承担科研流程中的很多关键环节，从生�
 | 项目 | Stars | 简介 | 接口 | LLM | 最近更新 |
 | --- | ---: | --- | --- | --- | --- |
 | [ResearchClawBench](https://github.com/InternScience/ResearchClawBench) | 21 | 一个包含 10 个领域、40 个真实科研任务的 benchmark，用来评估 AI agent 是否能产出接近发表质量的研究 | ![Web][i-web] ![CLI][i-cli] | ![Any][any] | 1 周内 |
+| [Bench-DoReMi](https://github.com/HeartyHaven/Bench-DoReMi) | 3 | 一个包含 65 个有故障的图像、文本和表格模型的 benchmark，用来评估 LLM agent 能否在不用梯度的情况下通过修改权重修复这些模型 | ![CLI][i-cli] | ![Any][any] | 1 周内 |
 | [paperreview.ai](https://paperreview.ai) | — | 来自 Stanford 的 agentic 论文审稿器，对论文的新颖性、严谨性和清晰度进行评分 | ![Web][i-web] | — | 1 周内 |
 
 ---
