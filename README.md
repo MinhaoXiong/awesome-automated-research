@@ -103,7 +103,7 @@ AI can now carry out research autonomously — from generating ideas and running
 | Skill & Workflow Packs | 8 | claude-scientific-skills, AI-Research-SKILLs, ARIS, uditgoenka/autoresearch |
 | Literature Search, Citation & Paper Tools | 6 | paper-search-mcp, PaperBanana, CitationClaw |
 | Vertical Domain Agents | 2 | MedgeClaw, BioClaw |
-| Benchmarks & Evaluation | 2 | ResearchClawBench, paperreview.ai |
+| Benchmarks & Evaluation | 3 | ResearchClawBench, paperreview.ai |
 
 <!-- Hidden for now: | Agent Infrastructure & Runtimes | 4 | ToolUniverse, infiAgent, station | -->
 
@@ -235,6 +235,7 @@ Frameworks and services that measure how well AI agents do research — scoring 
 | Project | Stars | Description | Interface | LLM | Update Recency |
 | --- | ---: | --- | --- | --- | --- |
 | [ResearchClawBench](https://github.com/InternScience/ResearchClawBench) | 21 | Benchmark with 40 real-science tasks across 10 domains that evaluates whether AI agents can produce publication-quality research | ![Web][i-web] ![CLI][i-cli] | ![Any][any] | last 1 week |
+| [Bench-DoReMi](https://github.com/HeartyHaven/Bench-DoReMi) | 3 | Benchmark of 65 faulty image, text and tabular models that evaluates whether LLM agents can repair them by editing weights without gradients | ![CLI][i-cli] | ![Any][any] | last 1 week |
 | [paperreview.ai](https://paperreview.ai) | — | Agentic paper reviewer by Stanford that scores research papers on novelty, rigor, and clarity | ![Web][i-web] | — | last 1 week |
 
 ---
