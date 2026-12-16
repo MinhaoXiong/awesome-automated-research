@@ -184,6 +184,7 @@ Reusable skill bundles, workflow templates, agent plugins, and scaffolding that 
 | [LabClaw](https://github.com/wu-yc/LabClaw) | 835 | 240 lab-oriented skills spanning biology, pharmacy, medicine, literature, and visualization | ![Skill][i-skill] ![OC][i-oc] | ![Any][any] | last 1 week |
 | [autoresearch-skill](https://github.com/olelehmann100kMRR/autoresearch-skill) | 429 | A skill that optimizes other skills: mutates prompts and keeps versions that score higher | ![Skill][i-skill] | ![Claude][cl] | last 1 week |
 | [PaperClaw](https://github.com/guhaohao0991/PaperClaw) | 196 | Scaffolding tool that generates domain-specific paper-reading agents from templates | ![Skill][i-skill] ![OC][i-oc] | ![Any][any] | last 1 month |
+| [X-Factor](https://github.com/nazeeh111/X-Factor) | 0 | Research framework for coding agents: test competing explanations, check a result against the original question, and leave reproducible code and evidence | ![Skill][i-skill] | ![Any][any] | last 1 week |
 
 ---
 
