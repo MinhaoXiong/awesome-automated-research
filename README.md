@@ -214,6 +214,7 @@ Paper retrieval, citation analysis, academic visualization, and publishing layer
 | [CitationClaw](https://github.com/VisionXLab/CitationClaw) | 200 | Analyzes who cites your papers, why, and generates visual impact dashboards | ![Web][i-web] ![CLI][i-cli] | ![OpenAI-compatible][oaic] | last 1 week |
 | [ClawPhD](https://github.com/ZhihaoAIRobotic/ClawPhD) | 136 | Converts papers into posters, diagrams, websites, and other shareable assets | ![CLI][i-cli] | ![Claude][cl] ![GPT][gpt] ![Gemini][gem] ![DeepSeek][ds] | last 1 week |
 | [autoresearcher](https://github.com/eimenhmdt/autoresearcher) | 423 | Takes a research question and produces an automated literature review from Semantic Scholar | ![CLI][i-cli] | ![GPT][gpt] | over 1 year |
+| [Alfred Scholar](https://www.alfredscholar.com/) | — | Academic research workspace with multi-step literature review agents, source-grounded PDF chat, and a LaTeX editor that verifies citations against Crossref and arXiv | ![Web][i-web] | ![Any][any] | last 1 week |
 
 ---
 
