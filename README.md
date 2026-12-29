@@ -142,6 +142,7 @@ Tight modify-run-score-keep/discard loops. The goal is repeated metric improveme
 | [codex-autoresearch](https://github.com/leo-lilinxiao/codex-autoresearch) | 473 | Autoresearch loop built for OpenAI Codex with smart recovery when stuck | ![Skill][i-skill] | ![Codex][cdx] | last 1 week |
 | [autoresearch-mlx](https://github.com/trevin-creator/autoresearch-mlx) | 941 | Karpathy's autoresearch loop adapted for Apple Silicon Macs using MLX | ![CLI][i-cli] | ![Claude][cl] ![GPT][gpt] | last 1 month |
 | [autoresearch-claude-code](https://github.com/drivelineresearch/autoresearch-claude-code) | 182 | Autoresearch loop ported to Claude Code as a drop-in skill | ![Skill][i-skill] | ![Claude][cl] | last 1 month |
+| [scdo-autoresearch-pool](https://github.com/SCDO-MEL/scdo-autoresearch-pool) | 0 | Independent open-source multi-GPU DiLoCo and verifiable autoresearch pool extending [karpathy/autoresearch](https://github.com/karpathy/autoresearch) | ![CLI][i-cli] | Nemotron | last 1 week |
 
 ---
 
